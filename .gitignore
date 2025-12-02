@@ -1,0 +1,47 @@
+# Go build
+bin/
+*.exe
+*.out
+*.test
+
+# Go modules cache
+vendor/
+
+# R
+.Rhistory
+.Rproj.user/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# 大型数据 / 中间结果（你自己可以按实际路径再加）
+data/imgset.mat
+data/*.mat
+data/*.zip
+
+Downloads/
+Dataset/
+two-photon/
+*.mat
+*.zip
+*.npz
+
+# 图片大集合（如果你不想上传的话）
+*.tif
+*.tiff
+
+# macOS
+.DS_Store
+# large data / outputs (do NOT track)
+data/
+archive/
+out/
+results/
+shiny_tmp/
+test_images/
+features/
+summary/
+models/
+.cache/
